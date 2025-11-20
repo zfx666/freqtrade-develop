@@ -63,7 +63,7 @@ class Bollinger4h1hStructureStrategy(IStrategy):
     bb_stdev = DecimalParameter(1.5, 3.0, default=2.0, space="buy", optimize=True)
 
     # 均线参数（小时K线级别，可调整为5/20/50/100/200/500/1000/1500等）
-    ma_period = IntParameter(5, 1500, default=2000, space="buy", optimize=True)
+    ma_period = IntParameter(5, 1500, default=1000, space="buy", optimize=True)
 
     # 宽度阈值固定为5.5%
     BB_WIDTH_THRESHOLD = 0.055  # 5.5%
