@@ -58,12 +58,12 @@ class Bollinger4h1hStructureStrategy(IStrategy):
     ignore_roi_if_entry_signal = False
 
     # 可配置参数
-    # 布林带参数（应用于4h数据）
+    # 布林带参数（应用于4h数据）"""  """
     bb_period = IntParameter(10, 50, default=20, space="buy", optimize=True)
     bb_stdev = DecimalParameter(1.5, 3.0, default=2.0, space="buy", optimize=True)
 
     # 均线参数（小时K线级别，可调整为5/20/50/100/200/500/1000/1500等）
-    ma_period = IntParameter(5, 1500, default=200, space="buy", optimize=True)
+    ma_period = IntParameter(5, 1500, default=1000, space="buy", optimize=True)
 
     # 宽度阈值固定为5.5%
     BB_WIDTH_THRESHOLD = 0.055  # 5.5%
